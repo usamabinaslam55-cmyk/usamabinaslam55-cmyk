@@ -1,70 +1,123 @@
-# Hey, I'm Usama Aslam! 👋
+# 👋 Hey, I'm Usama Aslam
 
-### Python | Django | Full Stack Web Developer
+<h3 align="center">
+  🐍 Python & Django Developer | Full Stack Engineer | ERP Solutions Architect
+</h3>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F58637&center=true&vCenter=true&width=600&lines=Python+%26+Django+Developer;Full+Stack+Web+Developer;ERP+%26+Business+Solutions;MSSQL+Database+Developer)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F58637&center=true&vCenter=true&width=750&lines=Building+Powerful+Web+Applications;Engineering+Scalable+Django+Solutions;Designing+Smart+ERP+Systems;Turning+Complex+Problems+Into+Code" alt="Typing SVG" />
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/usamabinaslam55-cmyk">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/usamaaslam14">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.fiverr.com/usamaz45">
+    <img src="https://img.shields.io/badge/Fiverr-Hire_Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" />
+  </a>
+</p>
 
-## 🙋‍♂️ About Me
-
-💻 I'm a Full Stack Web Developer specializing in Python and Django.
-
-🚀 I develop custom web applications, ERP systems, and business management solutions.
-
-🗄️ Experienced in Microsoft SQL Server (MSSQL), database management, and query optimization.
-
-⚙️ I enjoy automating business processes and solving real-world problems through software development.
-
-🌐 Experienced in managing multiple Django projects, Windows Server deployments, and application monitoring.
-
-📚 Always exploring new technologies and improving my development skills.
-
-🤝 Open to collaborating on Django projects, ERP solutions, and freelance opportunities.
-
-🎓 BS Information Technology (BSIT) graduate from the University of Gujrat (UOG).
-
-📍 Pakistan
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=usamabinaslam55-cmyk&label=PROFILE+VIEWS&color=F58637&style=flat-square" alt="Profile Views" />
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+## 🚀 About Me
 
-### Programming & Backend
+I'm a **Full Stack Web Developer** passionate about building practical, scalable, and business-oriented software solutions.
 
-![Python](https://skillicons.dev/icons?i=python)
-![Django](https://skillicons.dev/icons?i=django)
-![JavaScript](https://skillicons.dev/icons?i=js)
+My primary expertise lies in **Python, Django, and Microsoft SQL Server**, where I develop custom web applications, ERP systems, and intelligent business management solutions.
+
+I enjoy transforming complex business requirements into efficient software, optimizing database performance, automating workflows, and building reliable backend systems.
+
+- 💻 Specialized in Python & Django development.
+- 🏢 Experienced in ERP and business management applications.
+- 🗄️ Database development and optimization with Microsoft SQL Server.
+- ⚙️ Business process automation and custom software engineering.
+- 📊 Dynamic reporting and data-driven applications.
+- 🌐 Django deployment, Windows Server management, and monitoring.
+- 🎓 BS Information Technology — University of Gujrat (UOG).
+- 📍 Based in Pakistan.
+- 🤝 Open to collaboration, freelance projects, and development opportunities.
+
+> **My philosophy:** Build software that doesn't just work — build software that solves real problems.
+
+---
+
+## 🧰 Technology Arsenal
+
+### Backend Engineering
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,js" />
+</p>
 
 ### Frontend Development
 
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
+</p>
 
-### Database & Development Tools
+### Databases & Data Management
 
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![VS Code](https://skillicons.dev/icons?i=vscode)
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+</p>
 
-### Deployment & Other Technologies
+### Tools & Infrastructure
 
-![Windows](https://skillicons.dev/icons?i=windows)
-![Cloudflare](https://skillicons.dev/icons?i=cloudflare)
-![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-red?style=for-the-badge&logo=django&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,cloudflare" />
+</p>
+
+### Frameworks & Libraries
+
+<p>
+  <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/ReportLab-PDF_Reporting-orange?style=for-the-badge" />
+</p>
 
 ---
 
-## 💼 What I Build
+## 💡 What I Do Best
 
-- 🏢 **ERP Systems:** Business management, accounting, inventory, sales, and customer management.
-- 🌐 **Web Applications:** Custom Django-based applications and backend systems.
-- 📊 **Database Solutions:** MSSQL database management, query optimization, and reporting.
-- 📦 **Inventory Management:** Stock receiving, stock management, and reporting systems.
-- 🖨️ **PDF Reporting:** Dynamic PDF reports using ReportLab.
-- ⚙️ **Server Management:** Django deployment, application monitoring, and recovery solutions.
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🏢 ERP & Business Solutions</h3>
+      Custom ERP applications, accounting systems, inventory management, sales, purchasing, and customer management.
+    </td>
+    <td width="50%">
+      <h3>🐍 Django Development</h3>
+      Robust backend architecture, custom web applications, REST APIs, authentication, and business logic.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🗄️ Database Engineering</h3>
+      Microsoft SQL Server, complex SQL queries, database management, query optimization, and reporting.
+    </td>
+    <td width="50%">
+      <h3>📊 Reporting & Analytics</h3>
+      Dynamic reports, PDF generation, financial reporting, and business data presentation using ReportLab.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>⚙️ Automation & Integration</h3>
+      Workflow automation, system integrations, and solutions that simplify repetitive business operations.
+    </td>
+    <td width="50%">
+      <h3>🌐 Deployment & Monitoring</h3>
+      Windows Server deployments, Cloudflare Tunnel, application health monitoring, and incident tracking.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -72,42 +125,96 @@
 
 ### 🏢 Django ERP & Business Management Systems
 
-Business applications for accounting, inventory, sales, customer management, and financial operations using Django and Microsoft SQL Server.
+Business-focused applications designed to streamline everyday operations.
+
+- Accounting and financial management.
+- Inventory and stock management.
+- Sales, purchasing, and customer management.
+- MSSQL database integration.
+- Dynamic business reports.
+
+**Tech:** Python · Django · Microsoft SQL Server
 
 ### 🖥️ Django Server Manager
 
-A custom monitoring solution for multiple Django applications, including server resource monitoring, application health checks, and incident tracking.
+A custom monitoring and management solution for multiple Django applications hosted on Windows VPS.
+
+- Application health monitoring.
+- Server RAM and CPU tracking.
+- Incident detection and tracking.
+- Project availability monitoring.
+- Application recovery and operational insights.
+
+**Tech:** Python · Django · PowerShell · Windows Server
 
 ### 🤖 Smart Interview System
 
-An AI-based interview application featuring Text-to-Speech, Speech-to-Text, and automated answer similarity evaluation.
+An AI-powered interview application designed to automate the interview and evaluation process.
+
+- Text-to-Speech interview questions.
+- Speech-to-Text answer recognition.
+- Automated answer similarity evaluation.
+- Interview scoring and grading.
+- Category-based interview management.
+
+**Tech:** Python · Django · Speech Recognition · NLP
 
 ### 📊 VPS Monitoring & Incident Tracking
 
-A monitoring solution for CPU usage, RAM consumption, application errors, server incidents, and project availability.
+A centralized monitoring solution for tracking server performance and application stability.
+
+- CPU and RAM utilization.
+- Application error monitoring.
+- Incident history and tracking.
+- Server performance visibility.
+
+**Tech:** Python · Django · Windows Server
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Performance
 
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=usamabinaslam55-cmyk&theme=github_dark)
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=usamabinaslam55-cmyk&theme=github_dark" alt="GitHub Profile Summary" />
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=usamabinaslam55-cmyk&show_icons=true&theme=github_dark&hide_border=true)
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=usamabinaslam55-cmyk&show_icons=true&theme=github_dark&hide_border=true&title_color=F58637&icon_color=F58637&rank_icon=github" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=usamabinaslam55-cmyk&layout=compact&theme=github_dark&hide_border=true&title_color=F58637" alt="Top Languages" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=usamabinaslam55-cmyk&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-## 🤝 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/usamaaslam14)
-
-[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/usamaz45)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usamabinaslam55-cmyk)
+<p align="center">
+  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=usamabinaslam55-cmyk&theme=dark&hide_border=true&ring=F58637&fire=F58637&currStreakLabel=F58637" alt="GitHub Streak" />
+</p>
 
 ---
 
-### 💡 Building Solutions, One Line of Code at a Time!
+## 🤝 Let's Build Something Great Together
 
-⭐ Thanks for visiting my profile. Feel free to explore my repositories and connect with me!
+I'm always interested in connecting with developers, collaborating on interesting projects, and helping businesses turn their ideas into working software.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/usamaaslam14">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.fiverr.com/usamaz45">
+    <img src="https://img.shields.io/badge/Fiverr-Work_With_Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" />
+  </a>
+  <a href="https://github.com/usamabinaslam55-cmyk">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=F58637&height=120&section=footer" width="100%" />
+</p>
+
+<h3 align="center">
+  ⚡ Engineering Ideas. Building Solutions. Creating Impact.
+</h3>
+
+<p align="center">
+  ⭐ If you find my work interesting, consider exploring my repositories!
+</p>
